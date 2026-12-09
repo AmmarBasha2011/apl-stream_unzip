@@ -1,20 +1,20 @@
 {
-  "name": "stream_unzip",
-  "package": "stream-unzip",
-  "version": "1.0.0",
-  "title": "مكتبة stream_unzip — مكتبة stream_unzip للغة APL للغة APL",
-  "description": "مكتبة stream_unzip للغة APL. كلمات عربية للغة APL تلف حزمة stream_unzip.",
-  "entry": "stream_unzip_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "stream-unzip"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "stream_unzip"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-stream_unzip"
+ "name": "stream_unzip",
+ "package": "stream-unzip",
+ "version": "1.0.0",
+ "title": "مكتبة stream_unzip للغة APL",
+ "description": "مكتبة stream_unzip للغة APL. كلمات عربية للغة APL تلف حزمة stream_unzip.",
+ "entry": "stream_unzip_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "stream-unzip"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "stream_unzip"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-stream_unzip"
 }
