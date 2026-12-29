@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة stream_unzip للغة APL
 
 مكتبة stream_unzip للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `stream_unzip`.
